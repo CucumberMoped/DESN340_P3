@@ -1,0 +1,599 @@
+
+
+/* TYPE STYLES */
+
+/*.barlow-thin {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barlow-extralight {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.barlow-light {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.barlow-regular {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.barlow-medium {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semibold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.barlow-bold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-extrabold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-black {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.barlow-thin-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.barlow-extralight-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.barlow-light-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.barlow-regular-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.barlow-medium-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.barlow-semibold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.barlow-bold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.barlow-extrabold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.barlow-black-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+.barlow-semi-condensed-thin {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-extralight {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-light {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-regular {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-medium {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-semibold {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-bold {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-extrabold {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-black {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.barlow-semi-condensed-thin-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-extralight-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-light-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-regular-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-medium-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-semibold-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-bold-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-extrabold-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.barlow-semi-condensed-black-italic {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+.barlow-condensed-thin {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barlow-condensed-extralight {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.barlow-condensed-light {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.barlow-condensed-regular {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.barlow-condensed-medium {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-condensed-semibold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.barlow-condensed-bold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-condensed-extrabold {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-condensed-black {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.barlow-condensed-thin-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.barlow-condensed-extralight-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.barlow-condensed-light-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.barlow-condensed-regular-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.barlow-condensed-medium-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.barlow-condensed-semibold-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.barlow-condensed-bold-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.barlow-condensed-extrabold-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.barlow-condensed-black-italic {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+*/ 
+
+
+body {
+	color: #000000;
+	font-family: "Barlow", sans-serif;
+	font-size: 20px;
+	font-weight: 400;
+}
+
+h1 {
+	color: #0E5A66; /* Teal */
+	font-family: "Barlow Condensed", sans-serif;
+	font-size: 90px;
+	font-weight: 800;
+	line-height: 1;
+	margin: 0 0 32px 0;
+}
+
+.somwhere {
+	display: block;
+	margin-top: -16px;
+}
+
+.h1 {
+	color: #0E5A66; /* Teal */
+	font-family: "Barlow", sans-serif;
+	font-size: 78px;
+	line-height: 1;
+	letter-spacing: -2px;
+}
+
+
+h2 {
+	color: #0E5A66; /* Teal */
+	font-family: "Barlow Condensed", sans-serif;
+	font-size: 65px;
+	font-weight: 700;
+}
+
+h3 {
+	color: #1E1E1E; /* Black */
+	font-family: "Barlow Condensed", sans-serif;
+	font-size: 30px;
+	font-weight: 600;
+}
+
+.typesofclimbs {
+	margin-top: -50px;
+	margin-bottom: 67px;
+}
+
+h4 {
+	color: #ffffff; /* White */
+	font-family: "Space Grotesk", sans-serif;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 120%;
+	letter-spacing: -0.64px;
+}
+
+
+.threeclimbtypes {
+	color: #000000;
+	font-family: "Barlow", sans-serif;
+	font-size: 25px;
+	font-weight: 600;
+}
+
+.card-texts {
+
+}
+
+.card-links {
+	margin: 0px;
+	font-family: "Barlow", sans-serif;
+	font-size: 15px;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+
+p {
+	color: #000000; 
+	font-family: "Barlow";
+	font-size: 14pt;
+	font-weight: 400;
+	line-height: 140%;
+}
+
+
+.font-bolded {
+	font-weight: 700;
+}
+
+.bullet-list {
+	list-style: none;
+}
+
+
+.u-text-center {
+	text-align: center;
+}
+
+
+
+
+/* GLOBAL STYLES */
+
+.page-wrapper {
+	overflow: hidden;
+}
+
+
+.nav-util {
+	background-color: #1E1E1E;
+	padding: 16px 0px;
+}
+
+.nav-util-right {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 24px;
+}
+
+.nav-util-menu {
+	list-style-type: none;
+	padding: 0;
+	font-family: "Barlow", sans-serif;
+	font-size: 16px;
+	line-height: 100%;
+	width: 100%; /* this ensures they take up the whole width of the column */
+	display: flex;
+	gap: 24px; /* units in increments of 8 since pixels are base-8 (kinda like 8-bit or 16-bit*/
+	justify-content: right; /* aligns items along the y axis */
+	align-items: right; /* aligns items along the x axis */
+}
+
+.nav-util-menu a {
+	color: #ffffff;
+	text-decoration: none;
+	justify-content: flex-end;
+}
+
+.nav-util-icons {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+.nav-util-menu-icons {
+	width: 38px;
+	height: 38px;
+	padding: 2px;
+}
+
+
+.nav-main {
+	background-color: #0E5A66;
+	padding: 16px 0px;
+}
+
+.nav-wordmark {
+	font-family: "Barlow", sans-serif;
+	font-weight: 700;
+	font-size: 20px;
+	line-height: 120%;
+	text-transform: uppercase;
+	color: #FFF4E2;
+	text-decoration: none;
+}
+
+.nav-main-menu {
+	list-style-type: none;
+	padding: 0;
+	font-family: "Barlow Condensed", sans-serif;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 102%;
+	width: 100%;
+	display: flex;
+	gap: 40px;
+	justify-content: flex-end;
+}
+
+.nav-main-menu a {
+	color: #FFF4E2;
+	text-decoration: none;
+}
+
+
+
+
+.u-p-relative {
+	position: relative;
+}
+
+
+
+
+/* IMAGE STLYES */
+
+.home-image {
+	display: block;
+	width: 100%;
+	aspect-ratio: 5 / 6;
+	object-fit: cover;
+	object-position: center;  /* double check this */
+	border-radius: 10px;
+}
+
+.card-images {
+	display: block;
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	border-radius: 20px;
+}
+
+
+
+
+
+/* BACKGROUNDS */
+
+.background-peach {
+	background-color: #FFF4EC;
+	padding: 84px 0;
+}
+
+.card-background-peach {
+	background-color: #FFF4EC;
+	border-radius: 31px;
+	padding: 32px 32px 10px 32px;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+
+.background-muddyblue {
+	background-color: #7ED3CF;
+	padding: 84px 0;
+}
+
+
+
+
+
+/* BUTTON STYLES */
+
+.firstvisitbutton {
+	background-color: #E8604C;
+	padding: 15px 35px;
+	font-family: "Barlow Condensed", sans-serif;
+	font-weight: 700;
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 18px;
+	display: inline-block;
+	border-radius: 10px;
+	margin-top: 8px;
+}
+
+
+
+
+
