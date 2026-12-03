@@ -595,6 +595,21 @@ p {
 	border-radius: 10px;
 }
 
+.footer-contact-phone {
+	width: 21px;
+	height: 21px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.footer-contact-email {
+	width: 30px;
+	height: 30px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
 
 
 
@@ -659,6 +674,7 @@ footer {
 	font-size: 30px;
 	font-weight: 600;
 	color: #FFF4E2;
+	margin: 0px 0px 16px 0px;
 }
 
 .footer-text {
@@ -693,9 +709,14 @@ footer {
 
 .footer-contact {
 	display: flex;
+	align-items: center;
 	gap: 12px;
-	margin-top: 0;
-	padding-top: 0;
+	margin-top: 0px 0px 10px 0px;
+}
+
+.footer-contact p {
+	margin: 0px;
+	line-height: 120%;
 }
 
 .footer-left {
