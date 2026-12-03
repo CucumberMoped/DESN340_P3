@@ -632,6 +632,24 @@ p {
 	border-radius: 10px;
 }
 
+.auto-belay-2-img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 6 / 6;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 10px;
+}
+
+.bouldering-2-img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 6 / 6;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 10px;
+}
+
 .footer-contact-phone {
 	width: 21px;
 	height: 21px;
