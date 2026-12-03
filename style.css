@@ -701,6 +701,7 @@ footer {
 .footer-left {
 	display: flex;
 	flex-direction: column;
+	height: 260px;
 }
 
 
