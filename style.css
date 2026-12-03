@@ -679,6 +679,18 @@ footer {
 	color: #FFF4E2;
 }
 
+.footer-copyright-wrap {
+	margin: auto 0px 0px 0px;
+}
+
+.footer-copyright-text {
+	font-family: "Barlow", sans-serif;
+	font-size: 14px;
+	font-weight: 400;
+	color: #FFF4E2;
+	margin: 0px;
+}
+
 .footer-contact {
 	display: flex;
 	gap: 12px;
@@ -689,8 +701,6 @@ footer {
 .footer-left {
 	display: flex;
 	flex-direction: column;
-	justify-content: space-between;
-	height: 400px;
 }
 
 
