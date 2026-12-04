@@ -627,6 +627,11 @@ p {
 	padding-top: 80px;
 }
 
+.hamburger {
+	width: 32px;
+	display: none;
+}
+
 
 
 
@@ -967,6 +972,17 @@ footer {
 	.h4 {
 		font-size: 32px;
 	}
+
+
+	.hamburger {
+		display: block;
+		margin-left: auto;
+	}
+
+	.u-sm-none {
+		display: none;
+	}
+
 
 
 
