@@ -443,6 +443,21 @@ h4 {
 	margin: 0px 0px 40px 0px;
 }
 
+.classes-bullets {
+	color: #000000; 
+	font-family: "Barlow";
+	font-size: 14pt;
+	font-weight: 400;
+	line-height: 140%;
+}
+
+.passes-dropdown-headers {
+	color: #000000;
+	font-family: "Barlow", sans-serif;
+	font-size: 25px;
+	font-weight: 600;
+}
+
 
 p {
 	color: #000000; 
@@ -605,6 +620,13 @@ p {
 	margin: 0px 0px 36px 0px;
 }
 
+.pricing-details {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	padding-top: 80px;
+}
+
 
 
 
@@ -664,6 +686,20 @@ p {
 }
 
 .classes-imgs {
+	display: block;
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 10px;	
+}
+
+.location-icon {
+	width: 21px;
+	height: 21px;	
+}
+
+.map-img {
 	display: block;
 	width: 100%;
 	aspect-ratio: 3 / 2;
@@ -752,6 +788,24 @@ p {
 	margin: 0px 0px 23px 0px;
 }
 
+.peach-box {
+	background-color: #FFF4EC;
+	border-radius: 31px;
+	padding: 32px 32px 10px 32px;
+	height: 280px;
+	display: flex;
+	flex-direction: column;
+}
+
+.peach-box-2{
+	background-color: #FFF4EC;
+	border-radius: 31px;
+	padding: 32px 32px 10px 32px;
+	height: 350px;
+	display: flex;
+	flex-direction: column;
+}
+
 
 
 
@@ -803,6 +857,11 @@ p {
 
 .button-arrow {
 	width: 40px;
+	height: auto;
+}
+
+.dropdown-arrow {
+	width: 15px;
 	height: auto;
 }
 
@@ -873,6 +932,41 @@ footer {
 
 
 
+/* --- MOBILE STYLES ---*/
+
+@media screen and (max-width: 478px) {
+
+	h1 {
+		font-size: 56px;
+	}
+
+	.h1 {
+		font-size: 56px;
+	}
+
+	h2 {
+		font-size: 44px;
+	}
+
+	.h2 {
+		font-size: 44px;
+	}
+
+	h3 {
+		font-size: 32px;
+	}
+
+	.h3 {
+		font-size: 32px;
+	}
+
+	h4 {
+		font-size: 32px;
+	}
+
+	.h4 {
+		font-size: 32px;
+	}
 
 
 
