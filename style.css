@@ -383,10 +383,10 @@ h3 {
 
 
 h4 {
-	color: #ffffff; /* White */
-	font-family: "Space Grotesk", sans-serif;
+	color: #000000; /* Black */
+	font-family: "Barlow", sans-serif;
 	font-size: 32px;
-	font-weight: 700;
+	font-weight: 600;
 	line-height: 120%;
 	letter-spacing: -0.64px;
 }
@@ -435,6 +435,13 @@ h4 {
 	line-height: 140%;
 }
 
+.classes-subheaders {
+	margin: 0px 0px 16px 0px;
+}
+
+.classes-text {
+	margin: 0px 0px 40px 0px;
+}
 
 
 p {
@@ -583,6 +590,12 @@ p {
 	justify-content: space-between;
 }
 
+.classes-details {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+}
+
 .climbing-details-description {
 	color: #000000; 
 	font-family: "Barlow";
@@ -650,6 +663,15 @@ p {
 	border-radius: 10px;
 }
 
+.classes-imgs {
+	display: block;
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	object-position: center;
+	border-radius: 10px;	
+}
+
 .footer-contact-phone {
 	width: 21px;
 	height: 21px;
@@ -673,7 +695,7 @@ p {
 
 .background-peach {
 	background-color: #FFF4EC;
-	padding: 84px 0;
+	padding: 64px 0px 160px 0px;
 }
 
 .card-background-peach {
@@ -688,7 +710,7 @@ p {
 
 .background-muddyblue {
 	background-color: #7ED3CF;
-	padding: 84px 0;
+	padding: 64px 0px 160px 0px;;
 }
 
 .background-teal {
@@ -711,6 +733,16 @@ p {
 	top: 0px;
 	left: 0px;
 	opacity: 0.10;
+}
+
+.rock-wall-background-2 {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	top: 0px;
+	left: 0px;
+	opacity: 0.16;
 }
 
 .grey-box {
@@ -737,6 +769,41 @@ p {
 	display: inline-block;
 	border-radius: 10px;
 	margin-top: 8px;
+}
+
+.button-round-outline-peach {
+	background-color: #FFF4EC;
+	padding: 4px 24px;
+	font-family: Barlow Condensed;
+	font-weight: 700;
+	color: #000000;
+	text-decoration: none;
+	font-size: 18px;
+	display: inline-flex;
+	border-radius: 53px;
+	border: 2px solid #000000;
+	align-items: center;
+	gap: 12px;
+}
+
+.button-round-outline-muddyblue {
+	background-color: #7ED3CF;
+	padding: 4px 24px;
+	font-family: Barlow Condensed;
+	font-weight: 700;
+	color: #000000;
+	text-decoration: none;
+	font-size: 18px;
+	display: inline-flex;
+	border-radius: 53px;
+	border: 2px solid #000000;
+	align-items: center;
+	gap: 12px;
+}
+
+.button-arrow {
+	width: 40px;
+	height: auto;
 }
 
 
