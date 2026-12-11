@@ -347,7 +347,7 @@ h1 {
 }
 
 
-.somwhere {
+.somewhere {
 	display: block;
 	margin-top: -16px;
 }
@@ -887,6 +887,24 @@ p {
 	height: auto;
 }
 
+.back-to-top {
+	position: fixed;
+	right: 16px;
+	bottom: 16px;
+	width: 48px;
+	height: 48px;
+	border: none;
+	border-radius: 10px;
+	background-color: #FFF4E2;
+	color: #0E5A66;
+	font-size: 24px;
+	visibility: hidden;
+}
+
+.back-to-top.is-visible {
+	visibility: visible;
+}
+
 
 
 /* FOOTER STYLES */
@@ -952,6 +970,7 @@ footer {
 	flex-direction: column;
 	height: 260px;
 }
+
 
 
 
