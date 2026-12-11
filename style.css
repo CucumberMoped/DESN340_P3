@@ -545,7 +545,7 @@ p {
 	line-height: 100%;
 	width: 100%; /* this ensures they take up the whole width of the column */
 	display: flex;
-	gap: 24px; /* units in increments of 8 since pixels are base-8 (kinda like 8-bit or 16-bit*/
+	gap: 24px; /* units in increments of 8 since pixels are base-8 (kinda like 8-bit or 16-bit)*/
 	justify-content: right; /* aligns items along the y axis */
 	align-items: right; /* aligns items along the x axis */
 }
@@ -655,7 +655,7 @@ p {
 	width: 100%;
 	aspect-ratio: 5 / 6;
 	object-fit: cover;
-	object-position: center;  /* double check this */
+	object-position: center;
 	border-radius: 10px;
 	margin-top: 40px;
 }
@@ -673,7 +673,7 @@ p {
 	width: 100%;
 	aspect-ratio: 7.5 / 5;
 	object-fit: cover;
-	object-position: center;  /* double check this */
+	object-position: center;
 	border-radius: 10px;
 	margin-top: 40px;
 }
